@@ -17,3 +17,5 @@ media/
 #Secrets
 .env
 .env.*
+
+canvas_results.csv
